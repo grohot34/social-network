@@ -65,6 +65,28 @@ Frontend будет доступен на `http://localhost:3000`
 
 Подробное руководство по развертыванию находится в файле [DEPLOYMENT.md](./DEPLOYMENT.md)
 
+## 📖 Полезные материалы
+
+### Redis
+- [Разбираемся с Redis](https://habr.com/ru/companies/wunderfund/articles/685894/) - Habr
+- [Почему Redis работает так быстро, несмотря на то, что он однопоточный?](https://habr.com/ru/articles/888404/) - Habr
+- [Официальная документация Redis](https://redis.io/docs/)
+- [Spring Data Redis - руководство](https://spring.io/guides/gs/messaging-redis/)
+
+### Apache Kafka
+- [Kafka за 20 минут. Ментальная модель и как с ней работать](https://habr.com/ru/companies/kuper/articles/738634/) - Habr
+- [Apache Kafka: основы технологии](https://habr.com/ru/companies/slurm/articles/550934/) - Habr
+- [Официальная документация Apache Kafka](https://kafka.apache.org/documentation/)
+
+
+### Spring Boot
+- [Официальная документация Spring Boot](https://spring.io/projects/spring-boot)
+- [Spring Boot: от начала до продакшена](https://habr.com/ru/articles/257223/) - Habr
+
+### React
+- [Официальная документация React](https://react.dev/)
+- [Паттерны React](https://habr.com/ru/articles/309422/) - Habr
+
 ## 🔧 Структура проекта
 
 ```
